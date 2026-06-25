@@ -1,0 +1,369 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        -45deg,
+        #667eea,
+        #a889c7,
+        #6dd5ed,
+        #2193b0
+    );
+
+    background-size:400% 400%;
+
+    animation:bgMove 12s ease infinite;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+}
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+.box{
+
+    width:170px;
+
+    background:#c983b7;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    transition:0.3s;
+
+}
+button{
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+
+    background:linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+    box-shadow:0 8px 25px rgba(0,114,255,0.4);
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(0,114,255,0.6);
+}
+
+
+.container{
+
+    width:100%;
+    max-width:1200px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.25);
+
+    text-align:center;
+}
+
+h1{
+
+    color:white;
+
+    font-size:55px;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+}
+
+form{
+
+    margin-bottom:20px;
+}
+
+input{
+
+    width:65%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+
+    outline:none;
+
+    font-size:18px;
+}
+
+button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff6b81;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(255,107,129,0.5);
+}
+
+.weather-card{
+
+    margin-top:30px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:30px;
+}
+
+.city{
+
+    font-size:35px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+}
+
+.info{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.box{
+
+    width:170px;
+
+    background:rgb(233, 197, 253);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    transition:0.3s;
+}
+
+.box:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.box h2{
+
+    margin-bottom:10px;
+}
+
+.score{
+
+    width:180px;
+
+    height:180px;
+
+    margin:30px auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        gold,
+        orange
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+    font-weight:bold;
+
+    color:white;
+
+    box-shadow:0 0 25px rgba(255,165,0,0.6);
+
+    animation:pulse 2s infinite;
+}
+h2.mood-title {
+
+    margin-top:10px;
+
+    font-size:30px;
+    font-family:'times new roman',serif;
+}
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.advice{
+
+    margin-top:20px;
+
+    background:#fff4c7;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    font-size:18px;
+}
+
+.mood{
+
+    margin-top:20px;
+
+    background:#e8f5ff;
+
+    padding:20px;
+
+    border-radius:20px;
+}
+
+.mood h3{
+
+    margin-top:10px;
+
+    font-size:30px;
+}
+
+.essentials{
+
+    margin-top:20px;
+
+    background:#f8f9fa;
+
+    padding:20px;
+
+    border-radius:20px;
+}
+
+.essentials p{
+
+    margin:10px 0;
+
+    font-size:18px;
+}
+
+.forecast-title{
+
+    margin-top:30px;
+
+    margin-bottom:20px;
+}
+
+@media(max-width:768px){
+
+    input{
+
+        width:100%;
+
+        margin-bottom:10px;
+    }
+
+    button{
+
+        width:100%;
+    }
+
+    .box{
+
+        width:100%;
+    }
+
+    .city{
+
+        font-size:28px;
+    }
+}

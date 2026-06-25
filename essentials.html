@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Travel Essentials</title>
+
+<style>
+
+body{
+
+    font-family:Segoe UI;
+
+    background:#f4f6f9;
+
+    padding:30px;
+
+    text-align:center;
+}
+
+img{
+
+    width:80%;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+}
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    width:800px;
+
+    margin:auto;
+
+    margin-top:20px;
+}
+
+ul{
+    list-style-position: inside;
+    text-align:left;
+    width:300px;
+    margin:20px auto;
+}
+li{
+    margin:12px 0;
+    font-size:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="cityName"></h1>
+
+<img id="cityImage">
+
+<div class="card">
+
+<h2>Recommended Travel Essentials</h2>
+
+<ul>
+
+<li>Sunglasses</li>
+
+<li>Water Bottle</li>
+
+<li>Power Bank</li>
+
+<li>Umbrella</li>
+
+<li>Jacket</li>
+
+<li>Travel Documents</li>
+
+</ul>
+
+</div>
+
+<script>
+
+const params =
+new URLSearchParams(window.location.search);
+
+const city =
+params.get("city");
+
+document.getElementById("cityName").innerHTML =
+"Travel Essentials for " + city;
+
+document.getElementById("cityImage").src =
+"https://source.unsplash.com/1200x400/?"+city;
+
+</script>
+<script>
+
+const wikiCity = new URLSearchParams(
+window.location.search
+).get("city");
+
+fetch(
+`https://en.wikipedia.org/api/rest_v1/page/summary/${wikiCity}`
+)
+.then(res => res.json())
+.then(data => {
+
+    if(data.thumbnail)
+    {
+        document.getElementById("cityImage").src =
+        data.thumbnail.source;
+    }
+
+});
+
+</script>
+</body>
+
+</html>
